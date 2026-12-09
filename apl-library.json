@@ -1,20 +1,20 @@
 {
-  "name": "datacontract_specification",
-  "package": "datacontract-specification",
-  "version": "1.0.0",
-  "title": "مكتبة datacontract_specification — مكتبة datacontract_specification للغة APL للغة APL",
-  "description": "مكتبة datacontract_specification للغة APL. كلمات عربية للغة APL تلف حزمة datacontract_specification.",
-  "entry": "datacontract_specification_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datacontract-specification"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datacontract_specification"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datacontract_specification"
+ "name": "datacontract_specification",
+ "package": "datacontract-specification",
+ "version": "1.0.0",
+ "title": "مكتبة datacontract_specification للغة APL",
+ "description": "مكتبة datacontract_specification للغة APL. كلمات عربية للغة APL تلف حزمة datacontract_specification.",
+ "entry": "datacontract_specification_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datacontract-specification"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datacontract_specification"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datacontract_specification"
 }
